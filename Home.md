@@ -1,8 +1,7 @@
 **Project Vision** —
 
-Team DragonsBreath is a team of charismatic, dynamic, and entrepreneurial undergraduates whose goal is to create an Android based scavenger hunt called Quest. Quest will include features such as
-QR code verification, leader boards, team creation, open-world exploration, realistic graphics, and full immersion. Team DragonsBreath hopes to create a fun app targeted at Freshman and CS 108
-students who are unfamiliar with Calvin's campus.
+Team DragonsBreath hopes to create a fun app targeted at Freshman and CS 108 students who are unfamiliar with Calvin's campus. The end goal is to create an Android based scavenger hunt called Quest. Quest will include features such as
+leader boards, team creation, open-world exploration, realistic graphics, and full immersion.
 
 Quest, at its completion, will have a library of images taken from Calvin and a QR code associated with that image. Upon finding a code, the player will use their phone to scan and earn points.
 These points will be tracked and displayed for all users to see. Users will also be able to link up and make teams to pool their points against other teams.
